@@ -1,5 +1,7 @@
 # Sınav Haftası Tuvali
 
+[Vercel’de aç](https://sinav-haftasi-tuvali.vercel.app) · [Tanıtım videosu (75 saniye, sessiz)](docs/Tuval.mp4)
+
 İlk açılışta boş bir pano. Türkçe isteğini yaz veya örneklerden birine dokun. Önizlemede başlığı ve içeriği düzelt. “Tuvale ekle” ile sabitle. Sınav tarihini belirtmediysen kaydetmeden önce seç.
 
 - Geri sayım, görev listesi, not, pomodoro ve konu ilerlemesi.
